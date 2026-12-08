@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <clipPath id="wg-apple-icon-clip">
+      <circle cx="100" cy="100" r="65" />
+    </clipPath>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="#FFFFFF" />
+  <path
+    d="M 154 41 A 83 83 0 1 0 156 149 A 76 74 0 1 1 154 41 Z"
+    fill="#1F3A5F"
+  />
+  <path
+    d="M 160 66 A 69 69 0 0 1 102 169 A 64 64 0 0 0 157 66 Z"
+    fill="#1F3A5F"
+  />
+  <path
+    d="M 32 126 A 73 73 0 0 1 149 46 A 68 68 0 0 0 35 126 Z"
+    fill="#16A36A"
+  />
+  <path
+    d="M 167 56 A 84 84 0 0 1 92 184 A 78 78 0 0 0 163 59 Z"
+    fill="#16A36A"
+  />
+  <g clipPath="url(#wg-apple-icon-clip)" fill="#1F3A5F">
+    <rect x="46" y="132" width="15" height="40" rx="1.5" />
+    <rect x="68" y="114" width="15" height="58" rx="1.5" />
+    <rect x="90" y="124" width="15" height="48" rx="1.5" />
+    <rect x="112" y="96" width="15" height="76" rx="1.5" />
+    <polygon points="134,82 149,66 149,172 134,172" />
+  </g>
+  <path
+    d="M 38 128 L 58 112 L 78 96 L 94 111"
+    stroke="#1F3A5F"
+    strokeWidth="5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+  <circle cx="58" cy="112" r="5.5" fill="#FFFFFF" stroke="#1F3A5F" strokeWidth="3.5" />
+  <path d="M 98 118 L 98 72" stroke="#16A36A" strokeWidth="5" strokeLinecap="round" />
+  <path d="M 98 74 C 84 62 84 47 98 37 C 112 47 112 62 98 74 Z" fill="#16A36A" />
+  <path d="M 98 70 L 98 44" stroke="#FFFFFF" strokeWidth="1.6" strokeLinecap="round" />
+  <path d="M 97 95 C 76 93 64 81 64 62 C 82 64 94 74 97 95 Z" fill="#16A36A" />
+  <path d="M 94 91 Q 79 79 68 67" stroke="#FFFFFF" strokeWidth="1.6" strokeLinecap="round" />
+  <path d="M 99 88 C 102 68 114 58 131 56 C 130 74 118 86 99 88 Z" fill="#16A36A" />
+  <path d="M 102 85 Q 114 72 126 60" stroke="#FFFFFF" strokeWidth="1.6" strokeLinecap="round" />
+  <path
+    d="M 98 117 L 123 89 L 134 77"
+    stroke="#16A36A"
+    strokeWidth="5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+  <path d="M 127 84 Q 138 73 140 60" stroke="#16A36A" strokeWidth="2.75" strokeLinecap="round" />
+  <circle cx="140" cy="60" r="4" fill="#16A36A" />
+  <circle cx="123" cy="89" r="5.5" fill="#FFFFFF" stroke="#16A36A" strokeWidth="3.5" />
+  <path d="M 131 80 L 158 47" stroke="#1F3A5F" strokeWidth="5.5" strokeLinecap="round" />
+  <polygon points="166,37 148,43 162,55" fill="#1F3A5F" />
+</svg>
