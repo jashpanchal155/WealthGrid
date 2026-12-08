@@ -14,18 +14,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://wealth-grid-gray.vercel.app"),
   title: {
-    default: "WealthGrid — Precision Indian Financial Calculators",
+    default: "WealthGrid — Indian Personal Finance Toolkit",
     template: "%s | WealthGrid",
   },
   description:
-    "Precision Indian financial calculators for Fixed Deposits (FD), Systematic Investment Plans (SIP), and Loans & EMIs with interactive projections and saved portfolios.",
+    "Plan FD, SIP, and Loans with interactive real-time charts, cloud-saved plans, and guest mode.",
   openGraph: {
-    title: "WealthGrid — Precision Indian Financial Calculators",
+    title: "WealthGrid — Indian Personal Finance Toolkit",
     description:
-      "Calculate Fixed Deposits, SIP wealth growth, and Loan EMIs with interactive charts and saved plans.",
-    type: "website",
+      "Plan FD, SIP, and Loans with interactive real-time charts, cloud-saved plans, and guest mode.",
+    url: "https://wealth-grid-gray.vercel.app",
     siteName: "WealthGrid",
+    type: "website",
     locale: "en_IN",
   },
 };
